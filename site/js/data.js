@@ -59,7 +59,8 @@ window.GAME_DATA = {
     "Une sauvegarde non testée n'est pas une sauvegarde.",
     "Automatiser une fois, dormir pour toujours.",
     "Zéro downtime, zéro stress.",
-    "Le pipeline est vert, tout va bien."
+    "Le pipeline est vert, tout va bien.",
+    "Un commit signé vaut mieux que deux promesses."
   ],
 
   // nom d'équipe : animal + adjectif accordé
